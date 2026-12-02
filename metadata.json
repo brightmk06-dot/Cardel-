@@ -1,0 +1,6 @@
+{
+  "name": "PulseTrade",
+  "description": "Real-time market trends, secure trade execution, and tiered trading benefits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
